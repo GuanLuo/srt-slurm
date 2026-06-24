@@ -198,7 +198,7 @@ class RuntimeContext:
     frontend_port: int = FRONTEND_PUBLIC_PORT
 
     # Request plane for dynamo workers
-    request_plane: str = "nats"
+    request_plane: str = "tcp"
 
     @classmethod
     def from_config(
